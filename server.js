@@ -27,7 +27,9 @@ function auth(req, res, next) {
   }
   next();
 }
-
+app.get('/',(req, res)=>{
+    res.send('open code setup running successfully')
+})
 // 🚀 OpenCode endpoint
 app.post("/ai", auth, (req, res) => {
   const prompt = req.body.prompt;
@@ -52,7 +54,7 @@ app.post("/ai", auth, (req, res) => {
   });
 });
 
-const PORT = process.env.PORT || 6000;
+const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
   console.log(`🚀 OpenCode API running on port ${PORT}`);
