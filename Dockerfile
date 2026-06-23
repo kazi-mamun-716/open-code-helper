@@ -7,6 +7,8 @@ RUN npm install
 
 COPY . .
 
-EXPOSE 3000
+RUN npm install -g opencode
+
+EXPOSE 5000
 
 CMD ["node", "server.js"]
