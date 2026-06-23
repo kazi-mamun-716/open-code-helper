@@ -7,7 +7,7 @@ RUN npm install
 
 COPY . .
 
-RUN npm install -g opencode
+RUN npm install -g opencode-ai
 
 EXPOSE 5000
 
